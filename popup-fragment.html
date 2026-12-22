@@ -1,0 +1,162 @@
+<div class="container" id="injected-popup">
+  <header class="header">
+    <h2>A.F. Infosys – Automation Tool</h2>
+    <button id="settingsBtn" class="icon-btn">⚙️</button>
+  </header>
+
+  <main class="main">
+    <div class="row">
+      <label>
+        Login ID
+        <input id="loginId" type="text" placeholder="Enter Login ID" />
+      </label>
+
+      <span class="details">
+        <strong>ગામ :</strong> <i id="panchayat">...</i>
+      </span>
+    </div>
+
+    <div class="row">
+      <label>
+        Password
+        <input id="password" type="password" placeholder="Enter Password" />
+      </label>
+      <span class="details">
+        <strong>તાલુકો : </strong> <i id="district">...</i>
+      </span>
+    </div>
+
+    <div class="status-block">
+      <p class="flex">
+        <span class="details">
+          <strong>વર્ષ :</strong> <i id="year">...</i>
+        </span>
+        <span class="details">
+          <strong>જિલ્લો : </strong> <i id="state">...</i>
+        </span>
+      </p>
+    </div>
+
+    <div class="row">
+      <label>
+        From / ક્યાં થી શરુ
+        <input id="from" type="number" placeholder="From" />
+      </label>
+      <label>
+        To / ક્યાં સુધી પૂર્ણ
+        <input id="to" type="number" placeholder="To" />
+      </label>
+    </div>
+
+    <button id="start-delete" class="btn blue">
+      🏤 Milkat Delete / મિલકતની યાદી રદ
+
+      <span>
+        <svg
+          width="24"
+          height="24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          viewBox="0 0 24 24"
+        >
+          <polyline points="3 6 5 6 21 6" />
+          <path d="M19 6l-1 14H6L5 6" />
+          <path d="M10 11v6" />
+          <path d="M14 11v6" />
+          <path d="M9 6V4h6v2" />
+        </svg>
+      </span>
+    </button>
+
+    <button id="start-reciept-delete" class="btn blue">
+      📋 Reciept Delete / કરની પહોંચ રદ
+
+      <span>
+        <svg
+          width="24"
+          height="24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          viewBox="0 0 24 24"
+        >
+          <polyline points="3 6 5 6 21 6" />
+          <path d="M19 6l-1 14H6L5 6" />
+          <path d="M10 11v6" />
+          <path d="M14 11v6" />
+          <path d="M9 6V4h6v2" />
+        </svg>
+      </span>
+    </button>
+
+    <button id="start-add" class="btn green">
+      📝 Add Milkat / મિલકત માસ્ટર સંગ્રહ
+
+      <span>
+        <svg
+          width="24"
+          height="24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          viewBox="0 0 24 24"
+        >
+          <line x1="12" y1="5" x2="12" y2="19" />
+          <line x1="5" y1="12" x2="19" y2="12" />
+        </svg>
+      </span>
+    </button>
+
+    <button id="stop" class="btn red">
+      ⚠️ Stop Automation
+
+      <span
+        ><svg
+          width="24"
+          height="24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          viewBox="0 0 24 24"
+        >
+          <rect x="6" y="6" width="12" height="12" />
+        </svg>
+      </span>
+    </button>
+
+    <div class="progress-row" id="del-progress">
+      <p>Deleting Milkat Records / મિલકતની યાદી</p>
+      <div class="progress">
+        <div id="bar-delete" class="bar blue"></div>
+      </div>
+      <p id="delete-percent" class="percent">0%</p>
+    </div>
+
+    <div class="progress-row" id="reciept-progress">
+      <p>Deleting Milkat Reciepts / કરની પહોંચ</p>
+      <div class="progress">
+        <div id="bar-reciept" class="bar blue"></div>
+      </div>
+      <p id="reciept-percent" class="percent">0%</p>
+    </div>
+
+    <div class="progress-row" id="add-progress">
+      <p>Adding Milkat Records / મિલકતની માસ્ટર</p>
+      <div class="progress">
+        <div id="bar-add" class="bar green"></div>
+      </div>
+      <p id="add-percent" class="percent">0%</p>
+    </div>
+  </main>
+</div>
+
+<script src="popup.js"></script>

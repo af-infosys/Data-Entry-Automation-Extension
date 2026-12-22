@@ -1,0 +1,389 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>A.F. Infosys – Automation Tool</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <div class="container">
+      <header class="header">
+        <h2>A.F. Infosys – Automation Tool</h2>
+        <button id="settingsBtn" class="icon-btn">⚙️</button>
+      </header>
+
+      <main class="main edit">
+        <div class="row">
+          <label for="mname"> મકાન માલીકનું નામ </label>
+          <input type="checkbox" id="mname" name="mname" />
+        </div>
+
+        <div class="row">
+          <label for="m_year"> મૂલ્યાંકન વર્ષ </label>
+          <input type="checkbox" id="m_year" name="m_year" />
+        </div>
+
+        <div class="row">
+          <label for="oname"> કબ્જેદારનું નામ </label>
+          <input type="checkbox" id="oname" name="oname" />
+        </div>
+
+        <div class="row">
+          <label for="society"> સોસાયટીનું નામ </label>
+          <input type="checkbox" id="society" name="society" />
+        </div>
+
+        <div class="row">
+          <label for="milkat_id"> ઘર નંબર </label>
+          <input type="checkbox" id="milkat_id" name="milkat_id" />
+        </div>
+
+        <div class="row">
+          <label for="old_milkat_id"> જુનો મિલકત નંબર </label>
+          <input type="checkbox" id="old_milkat_id" name="old_milkat_id" />
+        </div>
+
+        <div class="row">
+          <label for="tharav_no"> ઠરાવ નં. </label>
+          <input type="checkbox" id="tharav_no" name="tharav_no" />
+        </div>
+
+        <div class="row">
+          <label for="addhar_card"> આધાર કાર્ડ </label>
+          <input type="checkbox" id="addhar_card" name="addhar_card" />
+        </div>
+
+        <div class="row">
+          <label for="reshan_card"> રેશન કાર્ડ </label>
+          <input type="checkbox" id="reshan_card" name="reshan_card" />
+        </div>
+        <div class="row">
+          <label for="building_type"> મકાનની ટાઈપ </label>
+          <input type="checkbox" id="building_type" name="building_type" />
+        </div>
+        <div class="row">
+          <label for="milkat_value"> મકાનની કીમત </label>
+          <input type="checkbox" id="milkat_value" name="milkat_value" />
+        </div>
+        <div class="row">
+          <label for="vistar"> મકાનનો વિસ્તાર </label>
+          <input type="checkbox" id="vistar" name="vistar" />
+        </div>
+        <div class="row">
+          <label for="tap_connection"> નળ કનેક્શન </label>
+          <input type="checkbox" id="tap_connection" name="tap_connection" />
+        </div>
+        <div class="row">
+          <label for="description"> મિલકતનું વર્ણન </label>
+          <input type="checkbox" id="description" name="description" />
+        </div>
+        <div class="row">
+          <label for="tharav_date"> ઠરાવ તારીખ </label>
+          <input type="checkbox" id="tharav_date" name="tharav_date" />
+        </div>
+        <div class="row">
+          <label for="pancard"> પાનકાર્ડ </label>
+          <input type="checkbox" id="pancard" name="pancard" />
+        </div>
+        <div class="row">
+          <label for="mobile"> મોબાઈલ નંબર </label>
+          <input type="checkbox" id="mobile" name="mobile" />
+        </div>
+        <div class="row">
+          <label for="panchayat"> સર્વે / સીટી સર્વે પંચાયત </label>
+          <input type="checkbox" id="panchayat" name="panchayat" />
+        </div>
+
+        <!-- Current Tax -->
+        <hr />
+        <h2>ચાલુ માંગણું</h2>
+
+        <div class="row">
+          <label for="cur_gharTax"> ઘરવેરો </label>
+          <input type="checkbox" id="cur_gharTax" name="cur_gharTax" />
+        </div>
+        <div class="row">
+          <label for="cur_sapaTax"> સા.પા.વેરો </label>
+          <input type="checkbox" id="cur_sapaTax" name="cur_sapaTax" />
+        </div>
+        <div class="row">
+          <label for="cur_specTax"> ખાસ પાણી વેરો </label>
+          <input type="checkbox" id="cur_specTax" name="cur_specTax" />
+        </div>
+        <div class="row">
+          <label for="cur_lightTax"> લાઈટવેરો </label>
+          <input type="checkbox" id="cur_lightTax" name="cur_lightTax" />
+        </div>
+        <div class="row">
+          <label for="cur_cleanTax"> સફાઈ વેરો </label>
+          <input type="checkbox" id="cur_cleanTax" name="cur_cleanTax" />
+        </div>
+        <div class="row">
+          <label for="cur_ta_ptax"> તાલુકા પં. કર </label>
+          <input type="checkbox" id="cur_ta_ptax" name="cur_ta_ptax" />
+        </div>
+
+        <!-- Previous Tax -->
+        <hr />
+        <h2>પાછલી બાકી</h2>
+
+        <div class="row">
+          <label for="pre_gharTax"> ઘરવેરો </label>
+          <input type="checkbox" id="pre_gharTax" name="pre_gharTax" />
+        </div>
+        <div class="row">
+          <label for="pre_sapaTax"> સા.પા.વેરો </label>
+          <input type="checkbox" id="pre_sapaTax" name="pre_sapaTax" />
+        </div>
+        <div class="row">
+          <label for="prev_specTax"> ખાસ પાણી વેરો </label>
+          <input type="checkbox" id="prev_specTax" name="prev_specTax" />
+        </div>
+        <div class="row">
+          <label for="prev_lightTax"> લાઈટવેરો </label>
+          <input type="checkbox" id="prev_lightTax" name="prev_lightTax" />
+        </div>
+        <div class="row">
+          <label for="prev_cleanTax"> સફાઈ વેરો </label>
+          <input type="checkbox" id="prev_cleanTax" name="prev_cleanTax" />
+        </div>
+        <div class="row">
+          <label for="prev_ta_ptax"> તાલુકા પં. કર </label>
+          <input type="checkbox" id="prev_ta_ptax" name="prev_ta_ptax" />
+        </div>
+
+        <button id="edit-records" class="btn orange">
+          📋 Milkat Edit
+
+          <span>
+            <svg
+              width="24"
+              height="24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              viewBox="0 0 24 24"
+            >
+              <polyline points="3 6 5 6 21 6" />
+              <path d="M19 6l-1 14H6L5 6" />
+              <path d="M10 11v6" />
+              <path d="M14 11v6" />
+              <path d="M9 6V4h6v2" />
+            </svg>
+          </span>
+        </button>
+
+        <!-- <button id="stop" class="btn red">
+          ⚠️ Stop Automation
+
+          <span
+            ><svg
+              width="24"
+              height="24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              viewBox="0 0 24 24"
+            >
+              <rect x="6" y="6" width="12" height="12" />
+            </svg>
+          </span>
+        </button>
+
+        <div class="progress-row" id="del-progress">
+          <p>Editing Milkat Records / મિલકતની યાદી</p>
+          <div class="progress">
+            <div id="bar-delete" class="bar orange"></div>
+          </div>
+          <p id="delete-percent" class="percent">0%</p>
+        </div> -->
+      </main>
+    </div>
+
+    <!-- <main class="main" style="display: none">
+      <div class="row">
+        <label>
+          Login ID
+          <input id="loginId" type="text" placeholder="Enter Login ID" />
+        </label>
+
+        <span class="details">
+          <strong>ગામ :</strong> <i id="panchayat">...</i>
+        </span>
+      </div>
+
+      <div class="row">
+        <label>
+          Password
+          <input id="password" type="password" placeholder="Enter Password" />
+        </label>
+        <span class="details">
+          <strong>તાલુકો : </strong> <i id="district">...</i>
+        </span>
+      </div>
+
+      <div class="status-block">
+        <p class="flex">
+          <span class="details">
+            <strong>વર્ષ :</strong> <i id="year">...</i>
+          </span>
+          <span class="details">
+            <strong>જિલ્લો : </strong> <i id="state">...</i>
+          </span>
+        </p>
+      </div>
+
+      <div class="row">
+        <label>
+          From / ક્યાં થી શરુ
+          <input id="from" type="number" placeholder="From" />
+        </label>
+        <label>
+          To / ક્યાં સુધી પૂર્ણ
+          <input id="to" type="number" placeholder="To" />
+        </label>
+      </div>
+
+      <button id="start-delete" class="btn blue">
+        🏤 Milkat Delete / મિલકતની યાદી રદ
+
+        <span>
+          <svg
+            width="24"
+            height="24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            viewBox="0 0 24 24"
+          >
+            <polyline points="3 6 5 6 21 6" />
+            <path d="M19 6l-1 14H6L5 6" />
+            <path d="M10 11v6" />
+            <path d="M14 11v6" />
+            <path d="M9 6V4h6v2" />
+          </svg>
+        </span>
+      </button>
+
+      <button id="start-reciept-delete" class="btn blue">
+        📋 Reciept Delete / કરની પહોંચ રદ
+
+        <span>
+          <svg
+            width="24"
+            height="24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            viewBox="0 0 24 24"
+          >
+            <polyline points="3 6 5 6 21 6" />
+            <path d="M19 6l-1 14H6L5 6" />
+            <path d="M10 11v6" />
+            <path d="M14 11v6" />
+            <path d="M9 6V4h6v2" />
+          </svg>
+        </span>
+      </button>
+
+      <a href="edit.html">
+        <button class="btn orange">
+          📋 Milkat Edit
+
+          <span>
+            <svg
+              width="24"
+              height="24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              viewBox="0 0 24 24"
+            >
+              <polyline points="3 6 5 6 21 6" />
+              <path d="M19 6l-1 14H6L5 6" />
+              <path d="M10 11v6" />
+              <path d="M14 11v6" />
+              <path d="M9 6V4h6v2" />
+            </svg>
+          </span>
+        </button>
+      </a>
+
+      <button id="start-add" class="btn green">
+        📝 Add Milkat / મિલકત માસ્ટર સંગ્રહ
+
+        <span>
+          <svg
+            width="24"
+            height="24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            viewBox="0 0 24 24"
+          >
+            <line x1="12" y1="5" x2="12" y2="19" />
+            <line x1="5" y1="12" x2="19" y2="12" />
+          </svg>
+        </span>
+      </button>
+
+      <button id="stop" class="btn red">
+        ⚠️ Stop Automation
+
+        <span
+          ><svg
+            width="24"
+            height="24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            viewBox="0 0 24 24"
+          >
+            <rect x="6" y="6" width="12" height="12" />
+          </svg>
+        </span>
+      </button>
+
+      <div class="progress-row" id="del-progress">
+        <p>Deleting Milkat Records / મિલકતની યાદી</p>
+        <div class="progress">
+          <div id="bar-delete" class="bar blue"></div>
+        </div>
+        <p id="delete-percent" class="percent">0%</p>
+      </div>
+
+      <div class="progress-row" id="reciept-progress">
+        <p>Deleting Milkat Reciepts / કરની પહોંચ</p>
+        <div class="progress">
+          <div id="bar-reciept" class="bar blue"></div>
+        </div>
+        <p id="reciept-percent" class="percent">0%</p>
+      </div>
+
+      <div class="progress-row" id="add-progress">
+        <p>Adding Milkat Records / મિલકતની માસ્ટર</p>
+        <div class="progress">
+          <div id="bar-add" class="bar green"></div>
+        </div>
+        <p id="add-percent" class="percent">0%</p>
+      </div>
+    </main> -->
+
+    <script src="edit.js" defer></script>
+    <!-- <script src="popup.js"></script> -->
+  </body>
+</html>

@@ -1,0 +1,46 @@
+{
+  "manifest_version": 3,
+  "name": "Milkat Automation",
+  "version": "2.0",
+  "permissions": ["tabs", "storage", "scripting"],
+  "host_permissions": ["https://gramsuvidha.gujarat.gov.in/*"],
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/icon.png",
+      "48": "icons/icon.png",
+      "128": "icons/icon.png"
+    }
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["*://gramsuvidha.gujarat.gov.in/*"],
+      "js": ["override_alert.js"],
+      "run_at": "document_start"
+    },
+    {
+      "matches": ["https://gramsuvidha.gujarat.gov.in/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": [
+        "override-notify.js",
+        "override-notify-reciept.js",
+        "override-add.js",
+        "override-edit.js",
+        "override_autoTax.js",
+        "popup-fragment.html",
+        "popup.js",
+        "edit.js",
+        "popup.css"
+      ],
+      "matches": ["https://gramsuvidha.gujarat.gov.in/*"]
+    }
+  ]
+}
